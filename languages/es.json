@@ -448,6 +448,9 @@
     "TEXT_THEME_GRAPHITE": "Grafito",
     "TEXT_THEME_HIGH_CONTRAST": "Alto contraste",
     "TEXT_THEME_NIGHT_AMBER": "Ambar nocturno",
-    "TEXT_THEME_SUNLIGHT": "Luz solar"
+    "TEXT_THEME_SUNLIGHT": "Luz solar",
+    "TEXT_CALCULATOR": "Calculadora",
+    "TEXT_CALC_OVERFLOW": "Desbordamiento",
+    "TEXT_CALC_DIV_ZERO": "División por cero"
   }
 }
