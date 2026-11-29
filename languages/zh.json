@@ -488,6 +488,7 @@
     "TEXT_UI_RF_NO_LOCK_HINT": "禁止发射：见固件信息",
     "TEXT_CALCULATOR": "计算器",
     "TEXT_CALC_OVERFLOW": "溢出",
-    "TEXT_CALC_DIV_ZERO": "除零"
+    "TEXT_CALC_DIV_ZERO": "除零",
+    "TEXT_CALC_INVALID": "无效"
   }
 }

@@ -451,6 +451,7 @@
     "TEXT_THEME_SUNLIGHT": "Luz solar",
     "TEXT_CALCULATOR": "Calculadora",
     "TEXT_CALC_OVERFLOW": "Desbordamiento",
-    "TEXT_CALC_DIV_ZERO": "División por cero"
+    "TEXT_CALC_DIV_ZERO": "División por cero",
+    "TEXT_CALC_INVALID": "Inválido"
   }
 }
