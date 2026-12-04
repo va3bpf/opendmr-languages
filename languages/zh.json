@@ -489,6 +489,9 @@
     "TEXT_UI_RF_NO_LOCK_HINT": "禁止发射：见固件信息",
     "TEXT_HIDE_FREQUENCY": "隐藏频率",
     "TEXT_ADD_TO_ZONE": "加入区域",
-    "TEXT_P25_TRUNK_FOLLOW": "P25集群跟随"
+    "TEXT_P25_TRUNK_FOLLOW": "P25集群跟随",
+    "TEXT_KEY_MONITOR": "监听",
+    "TEXT_MONITOR_ANALOG_ONLY": "仅限 FM、AM、SSB",
+    "TEXT_KEY_MONITOR_HOLD": "监听（按住）"
   }
 }
