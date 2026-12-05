@@ -108,6 +108,7 @@
     "TEXT_DELETE_CONTACT": "删除联系人",
     "TEXT_GROUP_CALL": "组呼",
     "TEXT_ALL_CALL": "全呼",
+    "TEXT_UNKNOWN": "未知",
     "TEXT_TONE_SCAN": "亚音扫描",
     "TEXT_LOW_BATTERY": "电量低!",
     "TEXT_AUTO": "自动",
