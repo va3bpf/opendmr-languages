@@ -494,6 +494,14 @@
     "TEXT_KEY_MONITOR": "监听",
     "TEXT_MONITOR_ANALOG_ONLY": "仅限 FM、AM、SSB",
     "TEXT_KEY_MONITOR_HOLD": "监听（按住）",
-    "TEXT_P25_ID_LOOKUP": "P25 查呼号"
+    "TEXT_P25_ID_LOOKUP": "P25 查呼号",
+    "TEXT_APRS_HEARD": "收到",
+    "TEXT_SCAN_SCANNING": "扫描中",
+    "TEXT_SCAN_PAUSED": "暂停",
+    "TEXT_SCAN_SIGNAL": "有信号，保持",
+    "TEXT_SCAN_STOPPED": "停在信号上",
+    "TEXT_SCAN_HINT_SCANNING": "暂停   红键 停止",
+    "TEXT_SCAN_HINT_SIGNAL": "继续   * 跳过",
+    "TEXT_SCAN_HINT_STOPPED": "或旋钮 继续扫描"
   }
 }
