@@ -165,6 +165,7 @@
     "TEXT_ECO_LEVEL": "省电级别",
     "TEXT_BUTTONS": "按键",
     "TEXT_LEDS": "指示灯",
+    "TEXT_STANDBY_LED": "待机指示灯",
     "TEXT_SCAN_DWELL_TIME": "扫描驻留",
     "TEXT_BATTERY_CALIBRATION": "电池校准",
     "TEXT_LOW": "低",
