@@ -503,6 +503,9 @@
     "TEXT_SCAN_HINT_SIGNAL": "继续   * 跳过",
     "TEXT_SCAN_HINT_STOPPED": "或旋钮 继续扫描",
     "TEXT_UI_HASH_N_S": "# 切换 N/S",
-    "TEXT_UI_HASH_E_W": "# 切换 E/W"
+    "TEXT_UI_HASH_E_W": "# 切换 E/W",
+    "TEXT_STYLE": "风格",
+    "TEXT_STYLE_COLOUR": "彩色",
+    "TEXT_STYLE_CLASSIC": "经典"
   }
 }
