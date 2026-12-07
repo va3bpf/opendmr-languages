@@ -341,7 +341,6 @@
     "TEXT_UI_CHIP": "芯片",
     "TEXT_UI_MODEL": "机型",
     "TEXT_UI_BATTERY_GRAPH": "电池曲线",
-    "TEXT_UI_UP_DOWN": "上/下",
     "TEXT_UI_DOWN_FULL_LIST": "下键：完整名单",
     "TEXT_UI_EDIT": "修改",
     "TEXT_NOT_YET": "尚未实现",
@@ -502,6 +501,8 @@
     "TEXT_SCAN_STOPPED": "停在信号上",
     "TEXT_SCAN_HINT_SCANNING": "暂停   红键 停止",
     "TEXT_SCAN_HINT_SIGNAL": "继续   * 跳过",
-    "TEXT_SCAN_HINT_STOPPED": "或旋钮 继续扫描"
+    "TEXT_SCAN_HINT_STOPPED": "或旋钮 继续扫描",
+    "TEXT_UI_HASH_N_S": "# 切换 N/S",
+    "TEXT_UI_HASH_E_W": "# 切换 E/W"
   }
 }
