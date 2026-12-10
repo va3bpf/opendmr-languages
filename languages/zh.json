@@ -484,6 +484,7 @@
     "TEXT_SMS_FAILED": "未发出",
     "TEXT_SMS_NO_CHANNEL": "需要 DMR 或 M17 信道",
     "TEXT_SMS_FORMAT": "DMR短信格式",
+    "TEXT_SSB_TX": "SSB发射",
     "TEXT_SMS_HYTERA": "Hytera",
     "TEXT_SMS_MOTOROLA": "Motorola",
     "TEXT_SMS_DMR": "DMR",
