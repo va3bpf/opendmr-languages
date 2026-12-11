@@ -517,6 +517,7 @@
     "TEXT_UI_HASH_E_W": "# 切换 E/W",
     "TEXT_STYLE": "风格",
     "TEXT_STYLE_COLOUR": "彩色",
-    "TEXT_STYLE_CLASSIC": "经典"
+    "TEXT_STYLE_CLASSIC": "经典",
+    "TEXT_NXDN_RATE": "速率"
   }
 }
