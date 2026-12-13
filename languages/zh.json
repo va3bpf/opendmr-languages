@@ -287,6 +287,7 @@
     "TEXT_APRS_TURN_SLOPE": "转弯斜率",
     "TEXT_APRS_TURN_TIME": "转弯时间",
     "TEXT_AUTO_LOCK": "自动锁键",
+    "TEXT_AUTO_LOCK_PTT": "自动锁PTT",
     "TEXT_TRACKBALL": "轨迹球",
     "TEXT_DMR_FORCE_DMO": "强制直通",
     "TEXT_BOOT_SCREEN": "开机画面",
