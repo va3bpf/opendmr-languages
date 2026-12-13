@@ -203,6 +203,7 @@
     "TEXT_RADIO_OPTIONS": "电台设置",
     "TEXT_AUTO_NIGHT": "自动夜间",
     "TEXT_DMR_RX_AGC": "DMR接收AGC",
+    "TEXT_APRS_DENOISE": "APRS降噪",
     "TEXT_AGC_VERY_SOFT": "很轻",
     "TEXT_AGC_SOFT": "轻",
     "TEXT_AGC_MEDIUM": "中",
