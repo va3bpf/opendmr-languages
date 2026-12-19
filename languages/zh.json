@@ -80,7 +80,7 @@
     "TEXT_DMR_CC_SCAN": "色码扫描",
     "TEXT_BAND_LIMITS": "频段限制",
     "TEXT_BEEP_VOLUME": "提示音量",
-    "TEXT_DMR_MIC_GAIN": "DMR话筒",
+    "TEXT_DMR_MIC_GAIN": "数字话筒",
     "TEXT_FM_MIC_GAIN": "FM话筒",
     "TEXT_KEY_LONG": "长按",
     "TEXT_KEY_REPEAT": "连按",
