@@ -526,6 +526,8 @@
     "TEXT_MONITOR_ANALOG_ONLY": "仅限 FM、AM、SSB",
     "TEXT_KEY_MONITOR_HOLD": "监听（按住）",
     "TEXT_KEY_P25_HOLD": "P25 组号保持",
+    "TEXT_KEY_TG_LIST": "组列表",
+    "TEXT_TG_LIST_DIGITAL_ONLY": "仅限 DMR、P25、NXDN",
     "TEXT_P25_ID_LOOKUP": "P25 查呼号",
     "TEXT_APRS_HEARD": "收到",
     "TEXT_SCAN_SCANNING": "扫描中",
