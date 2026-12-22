@@ -222,6 +222,8 @@
     "TEXT_FREQ_SET_VHF": "VHF频率",
     "TEXT_GPS_ACQUIRING": "正在定位",
     "TEXT_ALTITUDE": "海拔",
+    "TEXT_SPEED": "速度",
+    "TEXT_COURSE": "航向",
     "TEXT_CALIBRATION": "校准",
     "TEXT_FREQ_SET_UHF": "UHF频率",
     "TEXT_CAL_FREQUENCY": "频率",
