@@ -537,6 +537,7 @@
     "TEXT_QR_MAP_OSM": "OpenStreetMap",
     "TEXT_QSY": "QSY",
     "TEXT_AFRS_NO_OFFSET": "无差频",
+    "TEXT_SCAN_ZONES": "扫描区域",
     "TEXT_P25_ID_LOOKUP": "P25 查呼号",
     "TEXT_APRS_HEARD": "收到",
     "TEXT_SCAN_SCANNING": "扫描中",
