@@ -558,6 +558,11 @@
     "TEXT_STYLE": "风格",
     "TEXT_STYLE_COLOUR": "彩色",
     "TEXT_STYLE_CLASSIC": "经典",
-    "TEXT_NXDN_RATE": "速率"
+    "TEXT_NXDN_RATE": "速率",
+    "TEXT_IDENTIFY": "识别模式",
+    "TEXT_IDENTIFYING": "正在识别...",
+    "TEXT_NO_DIGITAL_SIGNAL": "无数字信号",
+    "TEXT_ENCRYPTED": "加密",
+    "TEXT_APPLY": "应用"
   }
 }
