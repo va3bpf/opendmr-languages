@@ -512,7 +512,7 @@
     "TEXT_SMS_DMR": "DMR",
     "TEXT_SMS_DELETE_QM": "删除这条短信？",
     "TEXT_SMS_GROUP": "组呼",
-    "TEXT_SMS_HINT_KEYS": "0-9 输入  * 符号  # 预设短语",
+    "TEXT_SMS_HINT_KEYS": "* abc/ABC/123  返回删字  # 短语",
     "TEXT_SMS_RESEND": "重发",
     "TEXT_UI_CLOSE": "关闭",
     "TEXT_RF_NO_LOCK": "射频未锁定",
