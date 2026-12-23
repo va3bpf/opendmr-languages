@@ -571,6 +571,8 @@
     "TEXT_IDENTIFY": "识别模式",
     "TEXT_IDENTIFYING": "正在识别...",
     "TEXT_NO_DIGITAL_SIGNAL": "无数字信号",
+    "TEXT_TETRA_SEARCHING": "正在搜索 TETRA 基站...",
+    "TEXT_TETRA_NO_CELL": "没有 TETRA 基站",
     "TEXT_ENCRYPTED": "加密",
     "TEXT_APPLY": "应用",
     "TEXT_SSTV": "SSTV",
