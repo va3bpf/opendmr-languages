@@ -13,7 +13,7 @@ DM-32 / DM-32UV). The firmware has English only; the other languages are here, k
 
 Write `cjk.bin` even for an English interface: Han characters in channel and contact names need it.
 
-Today's `cjk.bin` (3.75 MB, with the 24 px names of dual watch) needs a firmware and CPS after 0.10.1: an older firmware's font area is too small, update the firmware first.
+Today's `cjk.bin` (3.78 MB): all GB2312 characters at 17 px, the most used ones at 20 px (the Large menu font), 24 px and 32 px; a missing character is drawn at the nearest size there is. It needs OpenDMR 0.13.0 or later: update the firmware first, then write the font.
 
 ## Files
 
