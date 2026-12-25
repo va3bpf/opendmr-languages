@@ -555,6 +555,7 @@
     "TEXT_QSY": "QSY",
     "TEXT_AFRS_NO_OFFSET": "无差频",
     "TEXT_SCAN_ZONES": "扫描区域",
+    "TEXT_SCAN_PRIORITY": "优先信道",
     "TEXT_P25_ID_LOOKUP": "P25 查呼号",
     "TEXT_APRS_HEARD": "收到",
     "TEXT_APRS_STATIONS": "收到的台站",
