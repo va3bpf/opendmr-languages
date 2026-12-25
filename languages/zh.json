@@ -622,6 +622,8 @@
     "TEXT_FONT_SIZE": "字体大小",
     "TEXT_FONT_SIZE_NORMAL": "标准",
     "TEXT_FONT_SIZE_LARGE": "大",
-    "TEXT_OWN_POSITION": "本机位置"
+    "TEXT_OWN_POSITION": "本机位置",
+    "TEXT_SCAN_ANALOG": "模拟",
+    "TEXT_SCAN_FOUND": "识别到的信号"
   }
 }
