@@ -647,6 +647,24 @@
     "TEXT_ACARS_EUROPE_AMERICA": "欧洲、美洲",
     "TEXT_ACARS_AMERICA": "北美",
     "TEXT_ACARS_ASIA": "亚太",
-    "TEXT_SCAN_SPECTRUM": "频谱"
+    "TEXT_SCAN_SPECTRUM": "频谱",
+    "TEXT_TOOLS": "工具",
+    "TEXT_ABOUT": "关于",
+    "TEXT_UI_OPEN": "打开",
+    "TEXT_UI_DIRECT": "直达",
+    "TEXT_GROUP_PIN": "密码",
+    "TEXT_GROUP_SLEEP": "电池和睡眠",
+    "TEXT_GROUP_GPS": "GPS 和卫星",
+    "TEXT_GROUP_IDS": "本机 ID",
+    "TEXT_GROUP_OTHER": "其他",
+    "TEXT_GROUP_TRANSMIT": "发射",
+    "TEXT_GROUP_DIGITAL": "数字模式",
+    "TEXT_GROUP_CALLS": "通话",
+    "TEXT_GROUP_HOME": "主界面",
+    "TEXT_GROUP_LOOK": "外观",
+    "TEXT_GROUP_BEEPS": "提示音",
+    "TEXT_GROUP_RECEIVE": "接收声音",
+    "TEXT_GROUP_BEACON": "信标",
+    "TEXT_GROUP_SMART": "智能信标"
   }
 }
