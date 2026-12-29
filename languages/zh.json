@@ -49,7 +49,7 @@
     "TEXT_GOTOCHANNEL": "转到",
     "TEXT_SCAN": "扫描",
     "TEXT_CHANNELTOVFO": "转到VFO",
-    "TEXT_VFOTOCHANNEL": "覆盖信道",
+    "TEXT_VFOTOCHANNEL": "VFO写入",
     "TEXT_VFOTONEWCHANNEL": "存新信道",
     "TEXT_GROUP": "组",
     "TEXT_PRIVATE": "个人",
@@ -163,9 +163,8 @@
     "TEXT_RADIO_INFO": "电台信息",
     "TEXT_TEMPERATURE_CALIBRATION": "温度校准",
     "TEXT_PIN_CODE": "密码",
-    "TEXT_PLEASE_CONFIRM": "请确认",
     "TEXT_VFO_FREQ_BIND_MODE": "频率绑定",
-    "TEXT_OVERWRITE_QM": "覆盖?",
+    "TEXT_OVERWRITE_QM": "覆盖此信道?",
     "TEXT_ECO_LEVEL": "省电级别",
     "TEXT_BUTTONS": "按键",
     "TEXT_LEDS": "指示灯",
@@ -743,6 +742,10 @@
     "TEXT_WX_RMT": "每月例行测试",
     "TEXT_WX_RWT": "每周例行测试",
     "TEXT_WX_DMO": "演习或演示",
-    "TEXT_KEY_BACKLIGHT": "背光开 / 关"
+    "TEXT_KEY_BACKLIGHT": "背光开 / 关",
+    "TEXT_CHANNEL_NOW": "信道现在",
+    "TEXT_CHANNEL_BECOMES": "改为",
+    "TEXT_CHANNEL_FROM": "来自",
+    "TEXT_NAME_STAYS": "名称不变"
   }
 }
