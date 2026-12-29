@@ -742,6 +742,7 @@
     "TEXT_WX_NPT": "全国定期测试",
     "TEXT_WX_RMT": "每月例行测试",
     "TEXT_WX_RWT": "每周例行测试",
-    "TEXT_WX_DMO": "演习或演示"
+    "TEXT_WX_DMO": "演习或演示",
+    "TEXT_KEY_BACKLIGHT": "背光开 / 关"
   }
 }
