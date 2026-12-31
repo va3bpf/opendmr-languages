@@ -420,6 +420,7 @@
     "TEXT_TONE_RISING": "上升",
     "TEXT_TONE_FALLING": "下降",
     "TEXT_TONE_MORSE_K": "摩尔斯K",
+    "TEXT_TONE_CUSTOM": "自定义",
     "TEXT_TAIL": "尾音消除",
     "TEXT_TAIL_PHASE": "相移240°",
     "TEXT_TAIL_55HZ": "55Hz",
