@@ -748,6 +748,7 @@
     "TEXT_CHANNEL_BECOMES": "改为",
     "TEXT_CHANNEL_FROM": "来自",
     "TEXT_NAME_STAYS": "名称不变",
-    "TEXT_SIGNAL_DBM": "信号强度"
+    "TEXT_SIGNAL_DBM": "信号强度",
+    "TEXT_SMS_NO_APRS": "需要 APRS 信道"
   }
 }
